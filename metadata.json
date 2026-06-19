@@ -1,0 +1,6 @@
+{
+  "name": "Shree Solar Solution",
+  "description": "Transparent & trusted rooftop solar installation services for Nohar, Bhadra, Rawatsar, and Taranagar. Calculate savings, estimate subsidies, and request direct consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
